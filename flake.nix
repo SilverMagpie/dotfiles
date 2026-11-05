@@ -15,12 +15,13 @@
   let
     variables = {
       username = "sophia";
-      hostname = "aperion";
+      hostname = "apeiron";
       hardware = "dell-xps-15-9560-intel";
       email = "sophie.markwell@protonmail.com";
       gitUsername = "SilverMagpie";
       userDescription = "Sophia Elona";
       editor = "nvim";
+    };
   in
   {
     nixosConfigurations.${variables.hostname} = nixpkgs.lib.nixosSystem {
