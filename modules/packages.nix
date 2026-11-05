@@ -27,7 +27,7 @@
     discordchatexporter-desktop
     dust
     fzf
-    ventoy
+#     ventoy
 
     ### WORKFLOW ###
     # libreoffice - stable branch
@@ -46,7 +46,7 @@
 
     ### COMMUNICATION ###
     # Vesktop - stable branch
-    stoat-desktop
+#     stoat-desktop
     signal-desktop
 
     ### MEDIA ###
