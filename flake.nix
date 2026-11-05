@@ -16,12 +16,11 @@
     variables = {
       username = "sophia";
       hostname = "aperion";
-      # hardware = "framework-12-13th-gen-intel";
+      hardware = "dell-xps-15-9560-intel";
       email = "sophie.markwell@protonmail.com";
       gitUsername = "SilverMagpie";
       userDescription = "Sophia Elona";
-      editor = "nvim"; # I know it slightly more than nano lol
-    };
+      editor = "nvim";
   in
   {
     nixosConfigurations.${variables.hostname} = nixpkgs.lib.nixosSystem {
