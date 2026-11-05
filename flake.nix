@@ -16,7 +16,7 @@
     variables = {
       username = "sophia";
       hostname = "apeiron";
-      hardware = "dell-xps-15-9550";
+      hardware = "dell-xps-15-9550-nvidia";
       email = "sophie.markwell@protonmail.com";
       gitUsername = "SilverMagpie";
       userDescription = "Sophia Elona";
