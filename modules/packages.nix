@@ -40,6 +40,7 @@
     syncthing
     python315
     hugo
+    jdk
     # deno # JavaScript
     # cargo # Rust
     # gradle # Java
