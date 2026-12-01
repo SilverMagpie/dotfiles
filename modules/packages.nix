@@ -27,10 +27,9 @@
     discordchatexporter-desktop
     dust
     fzf
-#     ventoy
 
     ### WORKFLOW ###
-    # libreoffice - stable branch
+    libreoffice
     vscodium
     typora
     obsidian
@@ -46,8 +45,7 @@
     # gradle # Java
 
     ### COMMUNICATION ###
-    # Vesktop - stable branch
-#     stoat-desktop
+    # stoat-desktop
     signal-desktop
 
     ### MEDIA ###
