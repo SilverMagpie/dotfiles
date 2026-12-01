@@ -3,8 +3,8 @@
 
   inputs = {
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-    nixpkgs.url = "nixpkgs/nixos-26.05";
-    nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
+    nixpkgs.url = "nixpkgs/nixos-unstable";
+#     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
 #     oxide_timer = { # morrigan's timer
 #       url = "path:./modules/oxide_timer";
 #       flake = true;

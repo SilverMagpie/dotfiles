@@ -47,6 +47,7 @@
     ### COMMUNICATION ###
     # stoat-desktop
     signal-desktop
+    vesktop
 
     ### MEDIA ###
     vlc

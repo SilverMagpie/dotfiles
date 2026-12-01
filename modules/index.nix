@@ -7,7 +7,7 @@
       ./net.nix
       ./packages.nix
       # ./stable.nix
-      ./unstable.nix
+      # ./unstable.nix
       ./vars.nix
     ];
 }
