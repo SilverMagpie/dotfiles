@@ -37,7 +37,7 @@
     pinta
     git
     syncthing
-    python315
+    # python315
     hugo
     jdk
     # deno # JavaScript
